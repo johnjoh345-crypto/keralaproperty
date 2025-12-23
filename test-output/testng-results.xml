@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-05T12:34:11 IST" name="Default suite" finished-at="2025-12-05T12:34:15 IST" duration-ms="3676">
+    <groups>
+    </groups>
+    <test started-at="2025-12-05T12:34:11 IST" name="Default test" finished-at="2025-12-05T12:34:15 IST" duration-ms="3676">
+      <class name="test.kplogintest$kptest">
+        <test-method is-config="true" signature="open()[pri:0, instance:test.kplogintest$kptest@22ff4249]" started-at="2025-12-05T12:34:11 IST" name="open" finished-at="2025-12-05T12:34:14 IST" duration-ms="3413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method is-config="true" signature="object()[pri:0, instance:test.kplogintest$kptest@22ff4249]" started-at="2025-12-05T12:34:14 IST" name="object" finished-at="2025-12-05T12:34:14 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="displayTitle()[pri:0, instance:test.kplogintest$kptest@22ff4249]" started-at="2025-12-05T12:34:14 IST" name="displayTitle" finished-at="2025-12-05T12:34:15 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- displayTitle -->
+        <test-method is-config="true" signature="object()[pri:0, instance:test.kplogintest$kptest@22ff4249]" started-at="2025-12-05T12:34:15 IST" name="object" finished-at="2025-12-05T12:34:15 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- object -->
+        <test-method signature="logintest()[pri:0, instance:test.kplogintest$kptest@22ff4249]" started-at="2025-12-05T12:34:15 IST" name="logintest" finished-at="2025-12-05T12:34:15 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+      </class> <!-- test.kplogintest$kptest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
